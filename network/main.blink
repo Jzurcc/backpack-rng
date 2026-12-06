@@ -1,0 +1,12 @@
+option ClientOutput = "../src/client/Net/init.luau"
+option ServerOutput = "../src/server/Net/init.luau"
+option Casing = Pascal
+option FutureLibrary = "None"
+option PromiseLibrary = "None"
+
+-- Placeholder event so Blink compiles cleanly; replace/expand with Backpacker RNG events.
+event Ping {
+	From: Client,
+	Type: Reliable,
+	Call: SingleAsync,
+}
