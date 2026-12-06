@@ -1,0 +1,17 @@
+# Roblox Studio lock & temporary files
+*.rbxl.lock
+*.rbxlx.lock
+
+# Backup reference template (kept locally only)
+Akira Template RNG.rbxl
+
+# Wally installed packages (reproducible via `wally install`)
+Packages/
+ServerPackages/
+
+# Generated Rojo artifacts
+sourcemap.json
+
+# Local editor & agent tooling
+.agents/
+.vscode/
