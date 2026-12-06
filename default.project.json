@@ -1,0 +1,46 @@
+{
+  "name": "BackpackerRNG",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "Packages": {
+        "$path": "Packages"
+      },
+      "Spr": {
+        "$path": "vendor/Spr.luau"
+      },
+      "ReplicaClient": {
+        "$path": "vendor/Replica/ReplicatedStorage/ReplicaClient.luau"
+      },
+      "ReplicaShared": {
+        "$path": "vendor/Replica/ReplicatedStorage/ReplicaShared"
+      },
+      "Shared": {
+        "$path": "src/shared",
+        "$ignoreUnknownInstances": true
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$path": "src/server",
+      "$ignoreUnknownInstances": true,
+      "ServerPackages": {
+        "$path": "ServerPackages"
+      },
+      "ReplicaServer": {
+        "$path": "vendor/Replica/ServerScriptService/ReplicaServer.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$path": "src/client",
+        "$ignoreUnknownInstances": true
+      }
+    }
+  }
+}
